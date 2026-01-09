@@ -19,7 +19,7 @@ To reduce spurious mapping, the pipeline allows two strategies:
 
 1. **Competitive mapping**: instead of mapping to the 
 reference genome, processed reads can be mapped to a 
-competitive reference, i.e. a Fasta file with the target 
+competitive reference, i.e. a FASTA file with the target 
 species' reference genome and a decoy genome from a 
 potentially contaminating species. Only reads that uniquely 
 map to the target species' genome are retained for downstream 
@@ -51,7 +51,7 @@ and microbial content by mapping reads to a user-defined
 database of microbial genomes. 
 
 Each step of the pipeline is described in detail on the 
-[Pipeline steps](3.-Pipeline-steps) page. 
+[Pipeline steps](2.-Pipeline-steps) page. 
 
 <img src="https://github.com/NBISweden/DNAharvester/blob/main/docs/images/DNAharvester_metromap.png"
 alt="DNAharvester Main Workflow" width="900"/>
@@ -64,7 +64,7 @@ alt="DNAharvester Main Workflow" width="900"/>
 
 DNAharvester offers an optional workflow to generate consensus 
 mitogenomes using the mapping-iterative assembler (MIA). See 
-the [Iterative Assembly workflow](3.-Pipeline-steps#iterative-assembly) 
+the [Iterative Assembly workflow](2.-Pipeline-steps#iterative-assembly) 
 page for more details. 
 
 <img src="https://github.com/NBISweden/DNAharvester/blob/main/docs/images/DNAharvester_metromap_mia.png"
@@ -76,7 +76,7 @@ DNAharvester also offers an optional workflow for taxonomic
 identification by competitive mapping to a user-defined 
 database of reference genomes (e.g., a database of mitogenomes 
 for all animals or plants). See the 
-[Taxonomic Classification workflow](3.-Pipeline-steps#taxonomic-classification) 
+[Taxonomic Classification workflow](2.-Pipeline-steps#taxonomic-classification) 
 page for more details. 
 
 <img src="https://github.com/NBISweden/DNAharvester/blob/main/docs/images/DNAharvester_metromap_si.png"

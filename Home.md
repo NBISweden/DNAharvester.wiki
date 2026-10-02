@@ -58,32 +58,6 @@ alt="DNAharvester Main Workflow" width="900"/>
 
 ---
 
-## Optional Workflows
-
-### Iterative Assembly of Mitogenomes Using MIA
-
-DNAharvester offers an optional workflow to generate consensus 
-mitogenomes using the mapping-iterative assembler (MIA). See 
-the [Iterative Assembly workflow](2.-Pipeline-steps#iterative-assembly) 
-page for more details. 
-
-<img src="https://github.com/NBISweden/DNAharvester/blob/main/docs/images/DNAharvester_metromap_mia.png"
-alt="DNAharvester MIA Workflow" width="600"/>
-
-### Taxonomic Identification
-
-DNAharvester also offers an optional workflow for taxonomic 
-identification by competitive mapping to a user-defined 
-database of reference genomes (e.g., a database of mitogenomes 
-for all animals or plants). See the 
-[Taxonomic Classification workflow](2.-Pipeline-steps#taxonomic-classification) 
-page for more details. 
-
-<img src="https://github.com/NBISweden/DNAharvester/blob/main/docs/images/DNAharvester_metromap_si.png"
-alt="DNAharvester TI Workflow" width="600"/>
-
----
-
 ## Contact
 
 For bug reports, comments, or suggestions, please open an 

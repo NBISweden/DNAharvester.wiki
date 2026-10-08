@@ -11,7 +11,8 @@ The pipeline takes raw FASTQ files with paired-end or single-end
 reads as input. The pipeline allows for the input of ancient, 
 historical, or modern DNA data. It performs quality control 
 with FastQC and MultiQC. Adapter sequences are trimmed with 
-Fastp and reads are merged in the case of paired-end data. 
+Fastp or AdapterRemoval3 and reads are merged in the case of 
+paired-end data. 
 The processed reads are then mapped per library to a reference 
 genome using one of three options: bwa-aln, bowtie2, or bwa-aln-mem 
 (for details, see [Mapping](2.-Pipeline-steps#mapping)). 
@@ -44,11 +45,15 @@ during library preparation (i.e., strand duplicates). Summary
 statistics are generated per library and per sample using 
 various tools, including FastQC, MultiQC, Samtools flagstat, 
 and Samtools depth. Variant calling and filtering can be 
-performed using bcftools, ANGSD, or both. For low-coverage 
+performed using bcftools, ANGSD and/or DeepVariant. For low-coverage 
 data, random allele sampling can be performed using ANGSD. 
 DNAharvester can also screen unmapped reads for pathogens 
 and microbial content by mapping reads to a user-defined 
 database of microbial genomes. 
+
+Already processed BAM files can also be used as input to run 
+variant calling, random sampling and sexing, see 
+[BAM sample sheet](1.-Pipeline-requirements-and-configuration#bam-sample-sheet). 
 
 Each step of the pipeline is described in detail on the 
 [Pipeline steps](2.-Pipeline-steps) page. 
